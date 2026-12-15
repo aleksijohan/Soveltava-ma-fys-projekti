@@ -10,7 +10,7 @@ from scipy.signal import butter, filtfilt
 st.title("Kävelydata-analyysi")
 
 
-URL = "URL = "https://raw.githubusercontent.com/aleksijohan/Soveltava-ma-fys-projekti/main/kavely.py
+URL = "https://raw.githubusercontent.com/aleksijohan/Soveltava-ma-fys-projekti/main/kavely.py
 
 # Alusta ja lopusta leikattavat sekunnit
 ALKU = 30
