@@ -19,7 +19,7 @@ LOPPU = 10
 # Datan luku
 
 df_gps = pd.read_csv(URL + "Location.csv")
-df_acc = pd.read_csv(URL + "Linear Accelerometer.csv")
+df_acc = pd.read_csv(URL + "Linear_Accelerometer.csv")
 
 # Rajaus: tarkat GPS-pisteet ja sama aikaväli molemmille
 df_gps = df_gps[df_gps["Horizontal Accuracy (m)"] < 6]
